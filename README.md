@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="banner.png" width="100%" alt="Kshitij Sarkar Banner"/>
+  <img src="./banner.png.png" width="100%" alt="Kshitij Sarkar Banner"/>
 </div>
 
 <br/>
